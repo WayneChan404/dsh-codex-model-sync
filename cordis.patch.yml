@@ -1,0 +1,4 @@
+# Host row (manual refresh API). The same package also exports its settings-page client.
+- insert:
+    - id: codex-model-sync
+      name: dsh-codex-model-sync

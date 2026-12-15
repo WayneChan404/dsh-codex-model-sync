@@ -1,0 +1,58 @@
+{
+  "name": "dsh-codex-model-sync",
+  "version": "0.2.0",
+  "description": "Sync ChatGPT Link's openai-codex model list with the models the local Codex client currently shows. DSH prompts when an update is available and writes only after confirmation.",
+  "author": "WayneChan404",
+  "license": "MIT",
+  "homepage": "https://github.com/WayneChan404/dsh-codex-model-sync#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WayneChan404/dsh-codex-model-sync.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WayneChan404/dsh-codex-model-sync/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "chatgpt-link",
+    "codex",
+    "gpt",
+    "model-sync"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "screenshots.json",
+    "LICENSE",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
