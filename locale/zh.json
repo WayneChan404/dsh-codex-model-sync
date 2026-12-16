@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "GPT 模型同步",
-    "description": "在 DSH 设置里手动检查本机 Codex 当前显示的模型，预览变更并确认后更新 ChatGPT Link 的 GPT 模型列表。只有点击时才会读取或写入，没有后台任务。"
+    "description": "打开 DSH 时检查本机 Codex 模型缓存，发现变化时提醒你。可在设置中预览变更，确认后才更新 ChatGPT Link 的 GPT 模型列表。"
   }
 }

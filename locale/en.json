@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "GPT model sync",
-    "description": "Manually check the models the local Codex client currently shows, preview the changes, and confirm an update to ChatGPT Link's GPT model list in DSH settings. Nothing is read or written until you click, and no background task runs."
+    "description": "Checks the local Codex model cache when DSH opens and alerts you to changes. Preview them in Settings. ChatGPT Link’s GPT model list changes only after you confirm."
   }
 }
